@@ -1,10 +1,10 @@
 {
-  "last_run_utc": "2026-12-27T23:14:03.544340+00:00",
+  "last_run_utc": "2026-12-28T02:53:05.879049+00:00",
   "last_errors": [
     "h-1b-regular: 403 Client Error: Forbidden for url: https://checkvisaslots.com/latest-us-visa-availability/h-1b-regular/",
     "h-1b-interview-waiver: 403 Client Error: Forbidden for url: https://checkvisaslots.com/latest-us-visa-availability/h-1b-interview-waiver/"
   ],
   "started": true,
   "last_block_alert": "2026-12-28",
-  "last_digest": "2026-12-24"
+  "last_digest": "2026-12-28"
 }
